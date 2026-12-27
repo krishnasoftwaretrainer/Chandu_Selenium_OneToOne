@@ -1,0 +1,67 @@
+Automation Testing:Re-Usability: Regression Testing
+----------------159
+Project Based 
+Product Based 
+
+WhatsUP:Messaging Status Voice Video 
+
+V1:Registration 
+V2:Login
+V3=V1+V2+V3  
+V2=V1+V2 
+
+Web App Testing:Selenium with Java 
+
+Automation Tool:Selenium[Script->Run]
+Programming Language:Java 
+Editors:EclipseIDE and IntellijIDEA
+
+Java Python .net JS/TS Ruby C C++
+
+Java:Programming Language
+1.To develop different types of app 
+[Software Developers].
+2.To Write Automation Script[SDET]
+
+Java:Core Java + Advanced Java 
+Basic Concepts + OOPS Concepts + Collections Concepts
+
+Introduction to Java:
+
+Application Types:
+-----------------
+1.Web Application:Client-Server[Cloud][J2SE]
+Request Response 
+2.DeskTop Application:Download and Installation.[J2SE]
+3.Mobile/Micro Application[J2ME]
+4.Enterprise Application:SBI TCS[J2EE]
+
+Open-Source:Free 
+
+WORA or WORM:Chrome/Edge/Firefox Windows/Mac/Linux
+
+Registration:Script
+Registration:Duplication 
+
+Write Program[.java]->Compilation[.class]-> Execution->OutPut
+Source Code[.java]->Windows
+Object Code[.class]
+
+Procedure Oriented:
+
+Object Oriented:OOPS
+1.Re-Usability
+2.Readability {} {} {} 
+3.Security
+
+Editor:IDE:Integrated Development Environment
+jetbrains.com/idea/download/
+
+PL:Java:JDK27 
+https://www.oracle.com/in/java/technologies/downloads/
+
+LTS:Long-Term Support (LTS)
+Normal:
+
+https://github.com/krishnasoftwaretrainer/Chandu_Selenium_OneToOne.git
+
