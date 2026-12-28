@@ -65,3 +65,149 @@ Normal:
 
 https://github.com/krishnasoftwaretrainer/Chandu_Selenium_OneToOne.git
 
+LTS:Long-Term Support (LTS)
+Normal:
+
+https://github.com/krishnasoftwaretrainer/Chandu_Selenium_OneToOne.git
+Pre-Define and User-Define
+classnames variablenames methodname objnames 
+Case-Sensitive:class Class CLASS 
+
+Rules:
+-----
+Digit:Dont Special Character:Except: $ _
+Alphabets:will Start 
+White Space:_ 
+Small Character:_hello5_world 
+
+Syntax:
+-------
+class classname
+{
+MainMethod()
+{
+Body;
+}
+}
+
+class Helloworld
+{
+public static void main(String[]args)
+{
+Body;
+}
+}
+
+CMD Commands:
+--------
+C:\Users\HP>javac hello.java
+error: file not found: hello.java
+Usage: javac <options> <source files>
+use --help for a list of possible options
+
+C:\Users\HP>cd/
+
+C:\>D:
+
+D:\>cd JavaPrograms
+
+D:\JavaPrograms>javac hello.java
+
+D:\JavaPrograms>java helloworld
+Hello World
+
+D:\JavaPrograms>java helloworld
+Hello World
+
+D:\JavaPrograms>javac hello.java
+
+D:\JavaPrograms>java helloworld
+Hello World
+Thank You
+
+D:\JavaPrograms>java helloworld
+
+Project
+Package
+Class
+MainMethod
+Body
+
+println() vs print()
+1 2
+1
+2
+
+Variables and DataTypes:
+--------------------
+20+10:
+Index:Zero n-1 10blocks:0 to 9
+Name:a, b 
+Address:1001 1002 
+
+Variable:Container:Hold/Store the values.
+Memory:
+
+DataTypes:
+--------
+
+Syntax:
+-----
+datatype variablename=Value;
+a=20;
+b=10;
+5kg 
+10g 1kg 
+
+1.Primitive:
+A.Numeric
+a.Plain Numbers: +3456  -98757
+i.byte
+ii.short
+iii.int 
+iv.long 
+b.Point Values:+987.4356  -9767.356
+i.float
+ii.double
+
+B.Non-Numeric:
+c.Boolean:true false
+d.char:'M'  'Y' 'N' 
+e.String:"Male"  "Yes"
+
+2.Non-Primitive
+
+Red Yellow Green 
+
+Declaration: int a,b;  a+b 
+Initialization
+Re-Initialization
+
+Input[Program]->Process->OutPut[JDK][Console]
+
+JDK :Java Development Kit 
+JRE : Java RunTime Environment
+JVM : Java Virtuval Machine[Compiler] 
+
+Static:Initialization inside program[Fixed Values].
+Dynamic:Initialization at RunTime[Temporary].
+
+Scanner Class:Dynamic
+-----------
+Object:
+nextByte();
+nextShort();
+
+InputMismatchException
+
+KeyWords 
+Identifiers
+Literals
+Constants
+Errors
+Comments
+Type Conversion
+
+Operators
+
+
