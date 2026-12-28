@@ -21,5 +21,6 @@ public class datatypesmemory
         String a="Krishna";
         a="fjf5434#$$#^$%";
         System.out.print(a);
+        
     }
 }

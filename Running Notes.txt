@@ -210,4 +210,70 @@ Type Conversion
 
 Operators
 
+Java Tokens:Token is a smallest part of any java program.
+
+1.KeyWords:Pre-Define/Built-in/Reserved/Library
+int float class etc..
+
+2.Identifiers:classname objname variablename etc..
+User-Defined:Rules 
+
+class addition
+int a;
+
+3.Literals:
+int a=10;
+String name="Krishna";
+Integer Literal
+Float or Double Literals 
+Boolean Literals 
+Char an String Literals 
+
+4.Constants:
+Integer:final int htno=101;
+Float or Double Literals 
+Boolean Literals 
+Char an String Literals 
+
+5.Variables:
+6.DataTypes:
+
+7.Errors:Mistake made by developers/SDET.
+A.CompileTime/Syntax Errors:
+B.RunTime/Exceptions:
+C.Logical Errors
+
+Compilation->Excution
+
+Comments:Non-Executable Statements
+User-Define:
+Re-Usability
+
+1.Single-Line: //
+2.Multi-Line:/*   */
+3.Documentation:Developers/Document Writers 
+
+Type Conversion:Type Casting
+------------Primitive
+byte b=127;
+char c='D';
+To convert values from one type to another type.
+
+1.Implicit/Automatic/Widening:Compiler
+Low Datatype to High Datatype
+byte-short-char-int-long-float-double
+127   145
+No data loss.
+
+ASCII Values:
+
+2.Explicit/Manual/Narrowing:Developer/SDET
+High Datatype to Low Datatype
+double-float-long-int-char-short-byte
+145 127
+Data Loss
+
+Operators:
+
+
 
